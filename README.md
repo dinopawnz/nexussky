@@ -4,4 +4,4 @@ Models and soundtrack for **Midnight Around The World**, a New Year's sky show i
 
 - `nx_*.glb.gz`: fireworks, drone pictures, confetti, the golden clock and the two Kodas
 - `nx_c*`: the "MIDNIGHT IN ..." signs, `nx_x*`: the "NEXT UP ..." signs (number = hours from UTC + 12, IN = India)
-- `nx_song.mp4`: the soundtrack (a tiny black film, so that everybody hears it equally loud). Own arrangement; the tune is the traditional "Auld Lang Syne", orchestral samples are VSCO 2 Community Edition (CC0)
+- `nx_song.mp4`: the soundtrack (a tiny black film, so that everybody hears it equally loud). A mix made for this show: songs from Pixabay (Pixabay Content License) by DIMMYSAD, Diogo Simoes, Pavetraxx and Stereo_Color, stretched and cut to the fireworks, with own countdown and firework sounds
